@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EduBoard - Student Progress Dashboard</title>
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    crossorigin="anonymous"
+    referrerpolicy="no-referrer"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <nav class="sidebar" aria-label="Sidebar Navigation">
+    <h1>EduBoard</h1>
+    <ul>
+      <li>
+        <a href="#" tabindex="0"><i class="fas fa-tachometer-alt" aria-hidden="true"></i>Dashboard</a>
+      </li>
+      <li>
+        <a href="#" tabindex="0"><i class="fas fa-book" aria-hidden="true"></i>Subjects</a>
+      </li>
+      <li>
+        <a href="#" tabindex="0"><i class="fas fa-calendar-check" aria-hidden="true"></i>Attendance</a>
+      </li>
+      <li>
+        <a href="#" tabindex="0"><i class="fas fa-user" aria-hidden="true"></i>Profile</a>
+      </li>
+      <li>
+        <a href="#" tabindex="0"><i class="fas fa-cog" aria-hidden="true"></i>Settings</a>
+      </li>
+    </ul>
+  </nav>
+
+  <div class="main-container">
+    <header class="topbar" role="banner">
+      <div class="profile-name" aria-label="Student profile name and picture">
+        <span>John Doe</span>
+        <img 
+          src="https://randomuser.me/api/portraits/men/45.jpg" 
+          alt="John Doe avatar" 
+          class="avatar" 
+          width="38" height="38" />
+      </div>
+      <button class="notification-btn" aria-label="View notifications">
+        <i class="fas fa-bell" aria-hidden="true"></i>
+        <span class="badge"></span>
+      </button>
+    </header>
+
+    <main class="content" role="main" tabindex="-1" aria-label="Student progress dashboard main content">
+      <!-- Overview Cards -->
+      <section class="overview-cards" aria-label="Student overview cards">
+        <article class="card">
+          <p>GPA</p>
+          <h2>3.85</h2>
+        </article>
+        <article class="card">
+          <p>Attendance %</p>
+          <h2>92%</h2>
+        </article>
+        <article class="card">
+          <p>Assignments Due</p>
+          <h2>4</h2>
+        </article>
+        <article class="card">
+          <p>Total Credits</p>
+          <h2>120</h2>
+        </article>
+      </section>
+
+      <!-- Progress Table -->
+      <section class="progress-table-section" aria-label="Subject progress table">
+        <h3>Subject Progress</h3>
+        <table class="progress-table">
+          <thead>
+            <tr>
+              <th scope="col">Subject</th>
+              <th scope="col">Progress</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Mathematics</td>
+              <td>
+                <div class="progress-bar-container" aria-label="Mathematics progress 75%">
+                  <div class="progress-bar" style="width: 75%;"></div>
+                </div>
+              </td>
+            </tr>
+            <tr>
+              <td>Physics</td>
+              <td>
+                <div class="progress-bar-container" aria-label="Physics progress 60%">
+                  <div class="progress-bar" style="width: 60%;"></div>
+                </div>
+              </td>
+            </tr>
+            <tr>
+              <td>Chemistry</td>
+              <td>
+                <div class="progress-bar-container" aria-label="Chemistry progress 85%">
+                  <div class="progress-bar" style="width: 85%;"></div>
+                </div>
+              </td>
+            </tr>
+            <tr>
+              <td>Computer Science</td>
+              <td>
+                <div class="progress-bar-container" aria-label="Computer Science progress 92%">
+                  <div class="progress-bar" style="width: 92%;"></div>
+                </div>
+              </td>
+            </tr>
+            <tr>
+              <td>English</td>
+              <td>
+                <div class="progress-bar-container" aria-label="English progress 70%">
+                  <div class="progress-bar" style="width: 70%;"></div>
+                </div>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <!-- Main Bottom Area Flex -->
+      <div style="display:flex; flex-wrap: wrap; gap: 2rem; justify-content: space-between;">
+        <!-- Upcoming Deadlines -->
+        <section class="deadlines-section" aria-label="Upcoming assignment deadlines">
+          <h3>Upcoming Deadlines</h3>
+          <ul class="deadlines-list">
+            <li>
+              <span class="date-badge" aria-label="Deadline September 25, 2025">Sep 25</span>
+              <div class="deadline-info">
+                <h4>Math Assignment 3</h4>
+                <p>Complete problems on integrals</p>
+              </div>
+            </li>
+            <li>
+              <span class="date-badge" aria-label="Deadline September 27, 2025">Sep 27</span>
+              <div class="deadline-info">
+                <h4>Physics Lab Report</h4>
+                <p>Submit temperature experiment report</p>
+              </div>
+            </li>
+            <li>
+              <span class="date-badge" aria-label="Deadline September 30, 2025">Sep 30</span>
+              <div class="deadline-info">
+                <h4>Computer Science Project</h4>
+                <p>Finalize and submit codebase</p>
+              </div>
+            </li>
+            <li>
+              <span class="date-badge" aria-label="Deadline October 2, 2025">Oct 2</span>
+              <div class="deadline-info">
+                <h4>Chemistry Quiz</h4>
+                <p>Prepare for organic chemistry quiz</p>
+              </div>
+            </li>
+          </ul>
+        </section>
+
+        <!-- Student Profile Info -->
+        <section class="profile-info-section" aria-label="Student profile information">
+          <h3>Profile Info</h3>
+          <div class="profile-card">
+            <div class="profile-field">
+              <label for="name">Name:</label>
+              <span id="name" tabindex="0">John Doe</span>
+            </div>
+            <div class="profile-field">
+              <label for="roll-no">Roll No:</label>
+              <span id="roll-no" tabindex="0">CS20251234</span>
+            </div>
+            <div class="profile-field">
+              <label for="email">Email:</label>
+              <span id="email" tabindex="0">john.doe@example.edu</span>
+            </div>
+            <div class="profile-field">
+              <label for="college">College:</label>
+              <span id="college" tabindex="0">Sri Krishna College of Technology</span>
+            </div>
+            <div class="profile-field">
+              <label for="department">Department:</label>
+              <span id="department" tabindex="0">Computer Science & Engineering</span>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
